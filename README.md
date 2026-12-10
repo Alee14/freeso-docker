@@ -1,4 +1,5 @@
-# FreeSO Docker
+[Use the official repo's docker as it is a better implementation.](https://github.com/riperiperi/FreeSO)
+# FreeSO Docker (Legacy)
 Running a FreeSO server on a Docker compose stack.
 
 Note: This will **not** be support for FreeSO itself, report any problems on the official repo.
